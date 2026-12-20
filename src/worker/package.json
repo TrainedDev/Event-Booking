@@ -1,0 +1,23 @@
+{
+  "name": "worker",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "types": "module",
+    "scripts": {
+        "worker:test": "nodemon --env-file=.env.test src/server.js",
+        "worker:dev": "nodemon --env-file=.env src/server.js",
+        "worker:prod": "nodemon --env-file=.env.production src/server.js"
+    },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bullmq": "^6.9.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "ioredis": "^6.2.0",
+    "nodemailer": "^10.6.8",
+    "nodemon": "^3.1.14"
+  }
+}
